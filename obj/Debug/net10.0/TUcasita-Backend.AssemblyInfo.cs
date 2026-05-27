@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TUcasita-Backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6d76c9d5eb1e724c77dd8af67c4b584919e2848")]
 [assembly: System.Reflection.AssemblyProductAttribute("TUcasita-Backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TUcasita-Backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
